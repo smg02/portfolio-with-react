@@ -6,6 +6,7 @@
 import { motion, useScroll, useTransform } from "motion/react";
 import { ArrowUp, Heart, Menu } from "lucide-react";
 import { useRef } from "react";
+import { Analytics } from "@vercel/analytics/react";
 
 const Navbar = ({ scrollYProgress }: { scrollYProgress: any }) => {
   const opacity = useTransform(scrollYProgress, [0.1, 0.2], [0, 1]);
@@ -411,6 +412,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <Analytics />
     </div>
   );
 }
