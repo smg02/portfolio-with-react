@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Gochi+Hand&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Anton", sans-serif;
+  --font-sans: "Gochi Hand", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-bg: #141414;
+  --color-ink: #E4E3E0;
+  --color-line: rgba(228, 227, 224, 0.2);
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply bg-bg text-ink font-sans antialiased selection:bg-ink selection:text-bg overflow-hidden;
+  }
+}
+
+.text-massive {
+  @apply font-display uppercase leading-[1.1] tracking-normal;
+}
+
+.outline-box {
+  @apply border border-line p-8 md:p-12 transition-colors duration-300;
+}
+
+.outline-box:hover {
+  @apply border-ink;
+}
