@@ -30,4 +30,4 @@ The application will be available at http://localhost:3000/
 ## Live Website
 
 You can view the live version of the site here:
-[I am the Link](ghouse-portfolio.vercel.app)
+[I am the Link](https://ghouse-portfolio.vercel.app/)

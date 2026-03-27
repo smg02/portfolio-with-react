@@ -17,7 +17,7 @@ const Navbar = ({ scrollYProgress }: { scrollYProgress: any }) => {
         style={{ opacity, y }}
         className="text-2xl font-display uppercase tracking-widest"
       >
-        Ghouse
+        Esuo
       </motion.div>
     </nav>
   );
@@ -187,6 +187,7 @@ const Skills = () => {
         "Linux",
         "Docker",
         "Figma",
+        "CorelDraw"
       ],
     },
   ];
@@ -314,7 +315,7 @@ const Footer = () => {
             Interested?
           </span>
           <h2 className="text-massive text-7xl md:text-[10vw]">
-            Drop me a line
+            <a href="#contact">Drop me a line</a>
           </h2>
         </div>
         <div className="text-right lg:pt-12">
@@ -330,11 +331,11 @@ const Footer = () => {
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-32">
         <div className="flex flex-col gap-6">
           <div className="text-4xl font-display uppercase tracking-widest">
-            Ghouse
+            Hey!
           </div>
           <p className="text-x uppercase tracking-widest opacity-50 leading-relaxed">
-            Hand Crafted <br /> with{" "}
-            <Heart size={12} className="inline fill-current" />
+            The bot wins<br />
+             99% of the time.
           </p>
           <button
             onClick={scrollToTop}
